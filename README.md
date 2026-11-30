@@ -1,3 +1,2 @@
 # Typing-Rush-pt.-2
-This is the description for the final project
-
+This project is a game called "Typing Rush". The goal of the game is to type in a certain amount of total letters and numbers before the timer runs out. There is a key pressed function that tracks the keys being pressed and uses that to splice the numbers/letters that pop up on the screen when you press them. There's also a win screen and a lose screen that is coded into the draw function. Whenever someone loses (meaning they didn't get enough letters/numbers in time) that screen pops up after the time runs out. Whenever someone is successful, there is a win screen that pops up after the time runs out. 
