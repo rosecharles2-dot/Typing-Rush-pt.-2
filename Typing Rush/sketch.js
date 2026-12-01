@@ -72,7 +72,7 @@ function draw() {
 
   // timer
 
-  let timeLeft = max(0, 60 - floor(millis() / 1000));
+  let timeLeft = max(0, 40 - floor(millis() / 1000));
 
   push();
   noStroke();
